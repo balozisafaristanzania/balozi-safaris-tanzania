@@ -1,0 +1,1 @@
+Open index.html in a browser. Keep the assets folder beside it. WhatsApp enquiries are configured for +255 626 873 131.
